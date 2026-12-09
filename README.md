@@ -1,4 +1,4 @@
-# BC Pro × HSL – tekoälylähettiläiden valmennus
+# BC Pro × HSL – tekoälyvalmentajien valmennus
 
 Ehdotus valmennuksen rakenteeksi ja sisällöiksi diaesityksenä, jota voi selata selaimessa.
 

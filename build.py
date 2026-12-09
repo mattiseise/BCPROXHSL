@@ -71,7 +71,7 @@ def kokoa() -> None:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>{otsikko}</title>
-<meta name="description" content="Ehdotus tekoälylähettiläiden valmennuksen rakenteeksi ja sisällöiksi.">
+<meta name="description" content="Tekoälyvalmentajien valmennuksen rakenne ja sisällöt.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231A0530'/%3E%3Cpath d='M16 4l12 12-12 12L4 16z' fill='%239D7DFF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

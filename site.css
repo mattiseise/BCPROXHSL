@@ -1,0 +1,47 @@
+/* Katselusivun oma tyyli. Diojen ulkoasu tulee tiedostosta diat/deck.css. */
+
+html, body { margin: 0; height: 100%; background: #0E0219; overflow: hidden; }
+body { font-family: 'Montserrat', Arial, sans-serif; color: #FFFFFF; }
+
+#nayttamo { position: fixed; left: 0; top: 0; right: 0; bottom: 0; cursor: pointer; }
+#kangas { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; margin: -540px 0 0 -960px; transform: scale(var(--mitta, 0.5)); transform-origin: center center; }
+
+/* Dia on kiinteä 1920 × 1080 -pinta, ja vain nykyinen dia näkyy */
+#kangas > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidden; display: none; }
+#kangas > section.nyt { display: block; animation: dianvaihto 280ms ease-out both; }
+@keyframes dianvaihto { from { opacity: 0; } to { opacity: 1; } }
+
+/* Slides-muodon oletukset, joita selain ei tee itse */
+#kangas h1, #kangas h2, #kangas h3, #kangas p, #kangas table { margin: 0; }
+#kangas x-shape { display: block; }
+#kangas x-shape[kind="ellipse"] { border-radius: 50%; }
+#kangas x-shape[kind="diamond"] { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+#kangas .pageno::after { content: attr(data-n); }
+#kangas .tbl { border-collapse: collapse; table-layout: fixed; }
+#kangas .tbl th, #kangas .tbl td { padding: 0.5em 0.7em; text-align: left; vertical-align: top; border-bottom: 2px solid #46325C; }
+#kangas .tbl td { font-weight: 400; }
+
+/* Ohjaimet: näkyvät, kun hiiri liikkuu tai painike on kohdistettuna */
+#ohjaimet { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 6px 10px; background: rgba(14, 2, 25, 0.82); border: 1px solid #46325C; border-radius: 999px; opacity: 0; transition: opacity 250ms ease; }
+#ohjaimet.nakyy, #ohjaimet:focus-within { opacity: 1; }
+#ohjaimet button { width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: #FFFFFF; font: 700 26px/1 'Montserrat', Arial, sans-serif; cursor: pointer; }
+#ohjaimet button:hover { background: #2B1842; }
+#ohjaimet button:focus-visible { outline: 3px solid #9D7DFF; outline-offset: 2px; }
+#laskuri { margin: 0; min-width: 76px; text-align: center; font-size: 16px; font-weight: 500; color: #D2CCDB; }
+.eijs { position: fixed; left: 0; right: 0; top: 40%; text-align: center; font-size: 20px; }
+
+@media (prefers-reduced-motion: reduce) {
+  #kangas section, #kangas section * { animation: none !important; }
+  #ohjaimet { transition: none; }
+}
+
+/* Tulostus ja PDF: jokainen dia omalle sivulleen */
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { height: auto; overflow: visible; background: none; }
+  #nayttamo { position: static; }
+  #kangas { position: static; margin: 0; transform: none; height: auto; }
+  #kangas > section { display: block; position: relative; break-after: page; }
+  #kangas section, #kangas section * { animation: none !important; }
+  #ohjaimet { display: none; }
+}

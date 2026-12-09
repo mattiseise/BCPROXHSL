@@ -1,0 +1,121 @@
+/* BC Pro -ilme: tumma liila pinta, kirkas liila aksentti, Montserrat (Gothamin korvaaja), ei pyöristyksiä, varjoja eikä kehyksiä. */
+
+section {
+  padding: 128px 128px 160px;
+  background: #1A0530;
+  color: #FFFFFF;
+  font-family: 'Montserrat', Arial, sans-serif;
+  counter-increment: page;
+}
+
+h1 { font-size: 96px; font-weight: 700; line-height: 1.05; letter-spacing: -1px; color: #FFFFFF; }
+h2 { font-size: 64px; font-weight: 700; line-height: 1.08; letter-spacing: -1px; color: #FFFFFF; }
+h3 { font-size: 32px; font-weight: 500; line-height: 1.2; color: #FFFFFF; }
+p { font-size: 28px; font-weight: 400; line-height: 1.45; color: #FFFFFF; }
+
+/* Rakenne */
+.stack { display: flex; flex-direction: column; gap: 48px; }
+.head { display: flex; flex-direction: column; gap: 20px; }
+.eyebrow { font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: 2px; color: #9D7DFF; }
+.eyebrow-light { font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: 2px; color: #FFFFFF; }
+.lead { font-size: 32px; font-weight: 400; line-height: 1.45; color: #D2CCDB; }
+.lead-light { font-size: 34px; font-weight: 400; line-height: 1.45; color: #FFFFFF; }
+
+/* Pysyvät elementit */
+.bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.logo { position: absolute; right: 216px; top: 64px; width: 171px; height: 52px; }
+.xhsl { position: absolute; right: 80px; top: 64px; width: 130px; height: 52px; font-size: 34px; font-weight: 700; line-height: 52px; color: #FFFFFF; text-align: right; }
+.xhsl-cover { position: absolute; left: 489px; top: 96px; width: 260px; height: 100px; font-size: 56px; font-weight: 700; line-height: 100px; color: #FFFFFF; }
+
+/* HSL:n ilme: HSL-sininen toisena tunnusvärinä (#007AC9) */
+.blue { background: #007AC9; }
+.dia-hsl { width: 28px; height: 28px; background: #007AC9; }
+.dia-s-hsl { width: 16px; height: 16px; background: #007AC9; flex: none; margin-top: 13px; }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1300px; font-size: 24px; font-weight: 400; line-height: 1.2; color: #A99FB8; }
+.pageno { position: absolute; right: 128px; bottom: 64px; width: 120px; height: 30px; font-size: 24px; line-height: 1.2; color: #A99FB8; text-align: right; }
+.pageno::after { content: counter(page); }
+
+/* Avaus, teemanvaihto ja lopetus */
+.logo-cover { position: absolute; left: 128px; top: 96px; width: 329px; height: 100px; }
+.cover-text { position: absolute; left: 128px; top: 380px; width: 1150px; display: flex; flex-direction: column; gap: 32px; }
+.violet { background: #775EC4; }
+.statement { position: absolute; left: 128px; top: 300px; width: 1250px; display: flex; flex-direction: column; gap: 36px; }
+.statement-title { font-size: 88px; font-weight: 700; line-height: 1.05; letter-spacing: -1px; color: #FFFFFF; }
+.logo-end { position: absolute; left: 631px; top: 400px; width: 657px; height: 200px; }
+.tagline { position: absolute; left: 128px; bottom: 200px; width: 1664px; font-size: 36px; font-weight: 700; line-height: 1.2; color: #FFFFFF; text-align: center; }
+.cobrand { position: absolute; left: 128px; bottom: 128px; width: 1664px; font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: 2px; color: #9D7DFF; text-align: center; }
+
+/* Ruudukot ja kortit */
+.cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.cols2-wide { display: grid; grid-template-columns: 2fr 3fr; gap: 64px; }
+.grid6 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; }
+.card { background: #2B1842; padding: 40px; display: flex; flex-direction: column; gap: 20px; }
+.mcard { background: #2B1842; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+.dia { width: 28px; height: 28px; background: #9D7DFF; }
+.num { font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: 2px; color: #9D7DFF; }
+.ctitle { font-size: 30px; font-weight: 500; line-height: 1.2; color: #FFFFFF; }
+.txt { font-size: 26px; font-weight: 400; line-height: 1.4; color: #D2CCDB; }
+.txt-s { font-size: 24px; font-weight: 400; line-height: 1.4; color: #D2CCDB; }
+
+/* Timanttiluettelo */
+.rows { display: flex; flex-direction: column; gap: 28px; }
+.rows-s { display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; gap: 24px; align-items: flex-start; }
+.dia-s { width: 16px; height: 16px; background: #9D7DFF; flex: none; margin-top: 13px; }
+.dia-xs { width: 14px; height: 14px; background: #9D7DFF; flex: none; margin-top: 11px; }
+.rowtxt { font-size: 30px; font-weight: 400; line-height: 1.35; color: #FFFFFF; }
+.rowtxt-s { font-size: 26px; font-weight: 400; line-height: 1.4; color: #D2CCDB; }
+
+/* Moduulin kulku */
+.timeline { display: flex; gap: 8px; align-items: flex-start; }
+.seg { display: flex; flex-direction: column; gap: 16px; }
+.bar { height: 112px; background: #2B1842; padding: 0 20px; display: flex; align-items: center; }
+.bar-break { height: 112px; background: #46325C; padding: 0 20px; display: flex; align-items: center; }
+.bar-main { height: 112px; background: #9D7DFF; padding: 0 20px; display: flex; align-items: center; }
+.min { font-size: 26px; font-weight: 700; line-height: 1.2; color: #FFFFFF; }
+.min-dark { font-size: 26px; font-weight: 700; line-height: 1.2; color: #1A0530; }
+.seglabel { font-size: 24px; font-weight: 500; line-height: 1.3; color: #FFFFFF; }
+
+/* Taulukko */
+.tbl { width: 1664px; font-size: 26px; line-height: 1.35; color: #D2CCDB; }
+.tbl-head { background: #2B1842; }
+.tbl th { color: #9D7DFF; text-align: left; }
+.tbl .mod { color: #FFFFFF; }
+.ecard { background: #2B1842; padding: 32px; border-radius: 24px; display: flex; flex-direction: column; gap: 16px; }
+.pill { align-self: flex-start; background: #007AC9; padding: 6px 20px; border-radius: 22px; font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: 0; color: #FFFFFF; }
+
+/* Liike: dian saapuessa otsikko tulee ensin ja sisältö sen jälkeen porrastettuna. Sääntöjen oma tila on lopputila. */
+@keyframes nousu { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes haivy { from { opacity: 0; } to { opacity: 1; } }
+
+.head { animation: nousu 400ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+.cols3 > .card, .cols2 > .mcard, .cols2-wide > .card, .grid6 > .mcard, .grid6 > .ecard, .rows > .row, .cols2 > .row, .timeline > .seg, .tbl { animation: nousu 400ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: 140ms; }
+
+.cols3 > .card:nth-child(2), .cols2 > .mcard:nth-child(2), .grid6 > .mcard:nth-child(2), .grid6 > .ecard:nth-child(2), .rows > .row:nth-child(2) { animation-delay: 220ms; }
+.cols3 > .card:nth-child(3), .cols2 > .mcard:nth-child(3), .grid6 > .mcard:nth-child(3), .grid6 > .ecard:nth-child(3), .rows > .row:nth-child(3) { animation-delay: 300ms; }
+.cols2 > .mcard:nth-child(4), .grid6 > .mcard:nth-child(4), .grid6 > .ecard:nth-child(4) { animation-delay: 380ms; }
+.grid6 > .mcard:nth-child(5), .grid6 > .ecard:nth-child(5) { animation-delay: 460ms; }
+.grid6 > .mcard:nth-child(6), .grid6 > .ecard:nth-child(6) { animation-delay: 540ms; }
+.cols2-wide > .card { animation-delay: 300ms; }
+
+/* Moduulin kulku: aikajana rakentuu vasemmalta oikealle, perustelut tulevat viimeisinä */
+.timeline > .seg:nth-child(2) { animation-delay: 210ms; }
+.timeline > .seg:nth-child(3) { animation-delay: 280ms; }
+.timeline > .seg:nth-child(4) { animation-delay: 350ms; }
+.timeline > .seg:nth-child(5) { animation-delay: 420ms; }
+.cols2 > .row { animation-delay: 500ms; }
+.cols2 > .row:nth-child(2) { animation-delay: 570ms; }
+
+/* Avaus, teemanvaihto ja lopetus */
+.logo-cover, .xhsl-cover { animation: haivy 500ms ease-out both; }
+.cover-text > .eyebrow, .cover-text > h1, .cover-text > .lead { animation: nousu 450ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: 120ms; }
+.cover-text > h1 { animation-delay: 220ms; }
+.cover-text > .lead { animation-delay: 340ms; }
+.statement > .eyebrow-light, .statement > .statement-title, .statement > .lead-light { animation: nousu 450ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.statement > .statement-title { animation-delay: 120ms; }
+.statement > .lead-light { animation-delay: 260ms; }
+.logo-end { animation: nousu 500ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.tagline { animation: haivy 500ms ease-out both; animation-delay: 260ms; }
+.cobrand { animation: haivy 500ms ease-out both; animation-delay: 420ms; }

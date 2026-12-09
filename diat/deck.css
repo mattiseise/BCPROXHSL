@@ -108,6 +108,10 @@ p { font-size: 28px; font-weight: 400; line-height: 1.45; color: #FFFFFF; }
 .cols2 > .row { animation-delay: 500ms; }
 .cols2 > .row:nth-child(2) { animation-delay: 570ms; }
 
+/* Kansidian bussi ajaa pisteviivaa pitkin vasemmasta reunasta paikalleen ja jarruttaa lopuksi */
+@keyframes ajo { from { transform: translateX(-1820px); } to { transform: translateX(0); } }
+.bussi { position: absolute; left: 1560px; top: 786px; width: 240px; height: 140px; animation: ajo 6s cubic-bezier(0.25, 0.25, 0.55, 1) both; }
+
 /* Avaus, teemanvaihto ja lopetus */
 .logo-cover, .xhsl-cover { animation: haivy 500ms ease-out both; }
 .cover-text > .eyebrow, .cover-text > h1, .cover-text > .lead { animation: nousu 450ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: 120ms; }

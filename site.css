@@ -13,6 +13,7 @@ body { font-family: 'Montserrat', Arial, sans-serif; color: #FFFFFF; }
 
 /* Slides-muodon oletukset, joita selain ei tee itse */
 #kangas h1, #kangas h2, #kangas h3, #kangas p, #kangas table { margin: 0; }
+#kangas svg { display: block; }
 #kangas x-shape { display: block; }
 #kangas x-shape[kind="ellipse"] { border-radius: 50%; }
 #kangas x-shape[kind="diamond"] { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
